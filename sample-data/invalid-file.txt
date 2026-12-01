@@ -1,0 +1,1 @@
+This file is intentionally not a CSV. Upload it to verify that the function skips non-CSV objects.
