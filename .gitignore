@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.env
+.env.*
+*.pem
+*.key
+service-account*.json
+credentials.json
+__pycache__/
+.venv/
+venv/
+.DS_Store
